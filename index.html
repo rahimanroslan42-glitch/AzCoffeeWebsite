@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - AZ Coffee | Setia Alam, Shah Alam</title>
+    <meta name="description" content="AZ Coffee in Setia Alam, Shah Alam — specialty coffee, signature Seasalt & Buttercream Lattes, artisan pizzas, all-day breakfast, and warm café vibes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caacupe+One&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="brand-link">
+                <img src="images/AZCoffeeLogo.png" alt="AZ Coffee's Logo" class="logo">
+                <div>
+                    <h1 class="brand-title">AZ Coffee</h1>
+                    <p class="header-p">Coffee for all</p>
+                </div>
+            </a>
+
+            <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+
+            <nav id="main-nav" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="about.html">About Us</a>
+                <div class="menu-dropdown">
+                    <a href="menu.html" class="menu-trigger">Menu</a>
+                    <button type="button" class="dropdown-toggle" aria-label="Toggle menu categories" aria-expanded="false">
+                        <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="dropdown-bar">
+                        <a href="menu.html" data-category="all">All Menu</a>
+                        <a href="menu.html#breakfast" data-category="breakfast">Breakfast</a>
+                        <a href="menu.html#lunch" data-category="lunch">Lunch</a>
+                        <a href="menu.html#pizza" data-category="pizza">Pizza</a>
+                        <a href="menu.html#side" data-category="side">Side</a>
+                        <a href="menu.html#beverages" data-category="beverages">Beverages</a>
+                    </div>
+                </div>
+                <a href="login.html">Log In</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero fade-in">
+            <span class="hero-badge">Setia Alam &bull; Shah Alam</span>
+            <h1>Crafted with Passion,<br>Served with Love</h1>
+            <p>Experience specialty coffee, local comfort plates, and artisanal pizzas in a warm, cozy neighborhood café built for every conversation.</p>
+            <div class="hero-actions">
+                <a href="menu.html" class="hero-btn">Explore Our Menu</a>
+                <a href="about.html" class="btn-outline">Visit Our Café</a>
+            </div>
+        </section>
+
+        <section class="home-section" data-reveal>
+            <div class="section-heading">
+                <h2>Crowd Favourites</h2>
+                <p>Signatures crafted daily at Seria 88 Business Centre</p>
+            </div>
+            <div class="highlights-grid">
+                <article class="highlight-card">
+                    <div>
+                        <span class="highlight-tag">Signature Coffee</span>
+                        <h3>Seasalt Latte</h3>
+                        <p>Velvety espresso balanced with rich cream and a subtle hint of sea salt — an AZ Coffee icon.</p>
+                    </div>
+                    <div class="highlight-meta">
+                        <span>Hot RM 11.90 &bull; Cold RM 12.90</span>
+                        <a href="menu.html#beverages">View &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="highlight-card">
+                    <div>
+                        <span class="highlight-tag">House Special</span>
+                        <h3>Buttercream Latte</h3>
+                        <p>Silky sweet cream folded over smooth espresso for a rich, comforting everyday pour.</p>
+                    </div>
+                    <div class="highlight-meta">
+                        <span>Hot RM 11.90 &bull; Cold RM 12.90</span>
+                        <a href="menu.html#beverages">View &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="highlight-card">
+                    <div>
+                        <span class="highlight-tag">Non-Coffee</span>
+                        <h3>Strawberry Matcha</h3>
+                        <p>Earthy ceremonial matcha layered over sweet house strawberry purée and chilled milk.</p>
+                    </div>
+                    <div class="highlight-meta">
+                        <span>Cold RM 14.90</span>
+                        <a href="menu.html#beverages">View &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="highlight-card">
+                    <div>
+                        <span class="highlight-tag">All-Day Kitchen</span>
+                        <h3>Big Breakfast &amp; Pizza</h3>
+                        <p>From hearty sourdough platters and Nasi Lemak to handcrafted Wagyu Pizza and creamy pasta.</p>
+                    </div>
+                    <div class="highlight-meta">
+                        <span>From RM 4.90</span>
+                        <a href="menu.html#breakfast">View &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-section" data-reveal>
+            <div class="visit-strip">
+                <div class="visit-item">
+                    <h4>Location</h4>
+                    <p>No. 21-GF, Persiaran Setia Utama, Seria 88 Business Centre, Setia Alam, 40170 Shah Alam, Selangor.</p>
+                </div>
+                <div class="visit-item">
+                    <h4>Opening Hours</h4>
+                    <p>Mon – Fri: 8:00 AM – 8:00 PM<br>Sat – Sun: 8:00 AM – 8:30 PM</p>
+                </div>
+                <div class="visit-item">
+                    <h4>Contact &amp; Socials</h4>
+                    <p>Tel: <a href="tel:+60189887579">+60 18-988 7579</a><br>@azcoffee.co on IG, TikTok &amp; FB</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="https://www.instagram.com/azcoffee.co/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/azcoffee.co/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.tiktok.com/@azcoffee.co" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="https://www.threads.net/@azcoffee.co" target="_blank" rel="noopener noreferrer">Threads</a>
+            </div>
+            <p>&copy; 2026 <span>AZ Coffee</span>. Setia Alam, Shah Alam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

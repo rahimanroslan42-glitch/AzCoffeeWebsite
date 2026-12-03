@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - AZ Coffee | Setia Alam, Shah Alam</title>
+    <meta name="description" content="Explore the full AZ Coffee menu: Breakfast, Pasta, Rice, Artisan Pizza, Sides, Signature Lattes, Matcha, and Frappes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caacupe+One&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="brand-link">
+                <img src="images/AZCoffeeLogo.png" alt="AZ Coffee's Logo" class="logo">
+                <div>
+                    <h1 class="brand-title">AZ Coffee</h1>
+                    <p class="header-p">Coffee for all</p>
+                </div>
+            </a>
+
+            <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+
+            <nav id="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <div class="menu-dropdown">
+                    <a href="menu.html" class="menu-trigger active" aria-current="page">Menu</a>
+                    <button type="button" class="dropdown-toggle" aria-label="Toggle menu categories" aria-expanded="false">
+                        <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="dropdown-bar">
+                        <a href="menu.html" data-category="all">All Menu</a>
+                        <a href="#breakfast" data-category="breakfast">Breakfast</a>
+                        <a href="#lunch" data-category="lunch">Lunch</a>
+                        <a href="#pizza" data-category="pizza">Pizza</a>
+                        <a href="#side" data-category="side">Side</a>
+                        <a href="#beverages" data-category="beverages">Beverages</a>
+                    </div>
+                </div>
+                <a href="login.html">Log In</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="starting-header fade-in">Our Menu</h1>
+        <p class="page-subtitle fade-in fade-in-delay-1">Freshly brewed specialty coffee, comforting local plates, and oven-baked artisan pizzas.</p>
+
+        <div class="menu-filter-bar fade-in fade-in-delay-2" role="group" aria-label="Filter menu by category">
+            <button type="button" class="filter-tab active" data-category="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-category="breakfast" aria-pressed="false">Breakfast</button>
+            <button type="button" class="filter-tab" data-category="lunch" aria-pressed="false">Lunch</button>
+            <button type="button" class="filter-tab" data-category="pizza" aria-pressed="false">Pizza</button>
+            <button type="button" class="filter-tab" data-category="side" aria-pressed="false">Side</button>
+            <button type="button" class="filter-tab" data-category="beverages" aria-pressed="false">Beverages</button>
+        </div>
+
+        <section class="menu-category active" id="breakfast" aria-labelledby="heading-breakfast">
+            <div class="menu-section-card">
+                <h3 class="h3-position" id="heading-breakfast">Breakfast</h3>
+                <h4 class="h4-size">Main Breakfast</h4>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name-wrap">
+                                <span class="item-name">Big Breakfast</span>
+                                <span class="signature-badge">Popular</span>
+                            </span>
+                            <span class="item-price">RM 28.90</span>
+                        </div>
+                        <p>Eggs your way (sunny side up / scrambled / omelette) with beef bacon, gourmet chicken sausage,
+                            roasted tomato, hash brown, mixed salad, sourdough toast and barbecue sauce.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Morning Platter</span>
+                            <span class="item-price">RM 15.90</span>
+                        </div>
+                        <p>Scrambled eggs on toasted sourdough paired with a savoury gourmet chicken sausage.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Classic Pancake</span>
+                            <span class="item-price">RM 13.90</span>
+                        </div>
+                        <p>Classic pancake served with maple syrup and butter.</p>
+                    </li>
+                </ul>
+
+                <h4 class="h4-size">Bagel (Cheese or Multiseed)</h4>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Bacon Egg Bagel</span>
+                            <span class="item-price">RM 24.90</span>
+                        </div>
+                        <p>Toasted bagel with cream spread, filled with scrambled eggs, beef bacon, sliced cheese, romaine
+                            lettuce and fresh sliced tomatoes.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Tuna Tartar Bagel</span>
+                            <span class="item-price">RM 19.90</span>
+                        </div>
+                        <p>Toasted bagel with cream cheese spread, filled with tuna mix, crisp romaine lettuce and fresh sliced
+                            tomatoes.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Cream Cheese Bagel</span>
+                            <span class="item-price">RM 13.90</span>
+                        </div>
+                        <p>Toasted bagel spread with cream cheese.</p>
+                    </li>
+                </ul>
+
+                <h4 class="h4-size">Others</h4>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Sourdough Toast with Kaya Spread</span>
+                            <span class="item-price">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Croissant Kaya Butter</span>
+                            <span class="item-price">RM 9.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Half Boiled Egg</span>
+                            <span class="item-price">RM 3.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name-wrap">
+                                <span class="item-name">Nasi Lemak</span>
+                                <span class="signature-badge">Local Fav</span>
+                            </span>
+                            <span class="item-price">RM 4.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Toast</span>
+                            <span class="item-price">RM 5.90</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="menu-category active" id="lunch" aria-labelledby="heading-lunch">
+            <div class="menu-section-card">
+                <h3 class="h3-position" id="heading-lunch">Lunch</h3>
+                <h4 class="h4-size">Pasta</h4>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Spaghetti Aglio e Olio Chicken Mushroom</span>
+                            <span class="item-price">RM 22.90</span>
+                        </div>
+                        <p>Classic spaghetti tossed in garlic-infused olive oil, sautéed with tender chicken slices and earthy
+                            mushrooms.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Spaghetti Aglio e Olio Seafood</span>
+                            <span class="item-price">RM 26.90</span>
+                        </div>
+                        <p>Spaghetti tossed in garlic-infused olive oil with a touch of chili flakes, served with succulent
+                            tiger prawns and fresh clams.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Spaghetti Carbonara with Beef Bacon</span>
+                            <span class="item-price">RM 27.90</span>
+                        </div>
+                        <p>Creamy spaghetti carbonara made with a rich egg-based sauce, white cheddar cheese, and savoury beef
+                            bacon.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Spaghetti Bolognese Meatball</span>
+                            <span class="item-price">RM 26.90</span>
+                        </div>
+                        <p>Classic spaghetti topped with bolognese sauce made with minced beef, tomatoes and aromatic herbs,
+                            served with three handcrafted meatballs.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Spaghetti Creamy Tomyam</span>
+                            <span class="item-price">RM 23.90</span>
+                        </div>
+                        <p>A Thai-inspired twist spaghetti in a creamy tomyam sauce packed with spicy, tangy flavors and loaded
+                            with juicy minced beef.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name-wrap">
+                                <span class="item-name">Spaghetti Spicy Buttermilk Chicken</span>
+                                <span class="signature-badge">Popular</span>
+                            </span>
+                            <span class="item-price">RM 22.90</span>
+                        </div>
+                        <p>Local's favourite of creamy spaghetti in rich buttermilk gravy with a kick of bird's eye chili and
+                            topped with crispy chicken.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Spaghetti Lemak Cili Api Tiger Prawn</span>
+                            <span class="item-price">RM 26.90</span>
+                        </div>
+                        <p>Traditional flavour of spaghetti simmered in a coconut gravy infused with bird's eye chili served
+                            with tiger prawns.</p>
+                    </li>
+                </ul>
+
+                <h4 class="h4-size">Rice</h4>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Spicy Buttermilk Chicken</span>
+                            <span class="item-price">RM 20.90</span>
+                        </div>
+                        <p>Crispy chicken popcorn tossed in spicy buttermilk sauce, served with steamed white rice, a sunny side
+                            up egg, and a side of green coral salad.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Lemak Cili Api Tiger Prawn</span>
+                            <span class="item-price">RM 24.90</span>
+                        </div>
+                        <p>Succulent tiger prawns simmered in a coconut gravy infused with bird's eye chili and served with
+                            steamed white rice, a sunny side up egg, and a side of green coral salad.</p>
+                    </li>
+                </ul>
+
+                <h4 class="h4-size">Salad</h4>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Grill Salmon with Mixed Salad</span>
+                            <span class="item-price">RM 36.90</span>
+                        </div>
+                        <p>Pan-seared salmon served with roasted tomato, mixed salad and garlic ranch sauce.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Caesar Salad</span>
+                            <span class="item-price">RM 12.90</span>
+                        </div>
+                        <p>Crisp romaine lettuce with caesar dressing, seasoned croutons, cherry tomato, parmesan and boiled
+                            egg.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="menu-category active" id="pizza" aria-labelledby="heading-pizza">
+            <div class="menu-section-card">
+                <h3 class="h3-position" id="heading-pizza">Pizza</h3>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name-wrap">
+                                <span class="item-name">Wagyu Pizza</span>
+                                <span class="signature-badge">Chef's Special</span>
+                            </span>
+                            <span class="item-price">RM 88.90</span>
+                        </div>
+                        <p>A luxurious pizza featuring premium wagyu beef slices, infused with the delicate aroma of saffron,
+                            complemented by mozzarella and a touch of fresh herbs.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Shredded Beef Pizza</span>
+                            <span class="item-price">RM 28.90</span>
+                        </div>
+                        <p>Slow-cooked pulled beef brisket, smoky barbecue notes, and gooey mozzarella over a rustic tomato base
+                            and garnished with minty aromatic sauce.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Chicken Alfredo Pizza</span>
+                            <span class="item-price">RM 28.90</span>
+                        </div>
+                        <p>Creamy Alfredo sauce topped with minced chicken, mozzarella, and a hint of parmesan, finished with
+                            herbs for a comforting, indulgent bite.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Beef Pepperoni Pizza</span>
+                            <span class="item-price">RM 28.90</span>
+                        </div>
+                        <p>Combination of smoky beef pepperoni, sweet caramelised onions, and melted mozzarella, layered on rich
+                            tomato sauce and baked until fluffy.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Margherita Pizza</span>
+                            <span class="item-price">RM 20.90</span>
+                        </div>
+                        <p>Italian classic topped with fresh tomato sauce, creamy mozzarella, and fragrant basil leaves.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="menu-category active" id="side" aria-labelledby="heading-side">
+            <div class="menu-section-card">
+                <h3 class="h3-position" id="heading-side">Side</h3>
+                <ul>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Chicken Strips Original</span>
+                            <span class="item-price">RM 18.90</span>
+                        </div>
+                        <p>A serving of three golden-crisp chicken strips, perfectly paired with our signature garlic ranch
+                            sauce for a delightful balance of flavour and texture.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Gochujang Chicken Strips</span>
+                            <span class="item-price">RM 21.90</span>
+                        </div>
+                        <p>Three chicken strips coated with gochujang sauce served with garlic ranch sauce.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">Mushroom Soup with Sourdough Toast</span>
+                            <span class="item-price">RM 16.90</span>
+                        </div>
+                        <p>Creamy and earthy mushroom soup made with fresh mushroom, and served with a side of warm crusty
+                            sourdough toast.</p>
+                    </li>
+                    <li>
+                        <div class="menu-item-header">
+                            <span class="item-name">French Fries</span>
+                            <span class="item-price">RM 10.90</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="menu-category active" id="beverages" aria-labelledby="heading-beverages">
+            <div class="menu-section-card">
+                <h3 class="h3-position" id="heading-beverages">Beverages</h3>
+                <h4 class="h4-size">Coffee</h4>
+                <div class="beverage-header">
+                    <span class="bev-name-header"></span>
+                    <span class="bev-hot-header">Hot</span>
+                    <span class="bev-cold-header">Cold</span>
+                </div>
+                <ul>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Espresso</span>
+                            <span class="bev-hot">RM 6.90</span>
+                            <span class="bev-cold">-</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Americano</span>
+                            <span class="bev-hot">RM 7.90</span>
+                            <span class="bev-cold">RM 8.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Flat White</span>
+                            <span class="bev-hot">RM 8.90</span>
+                            <span class="bev-cold">-</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Latte</span>
+                            <span class="bev-hot">RM 8.90</span>
+                            <span class="bev-cold">RM 9.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Cappuccino</span>
+                            <span class="bev-hot">RM 8.90</span>
+                            <span class="bev-cold">RM 9.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Vanilla Latte</span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Caramel Latte</span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Hazelnut Latte</span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Caramel Macchiato</span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Spanish Latte</span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Rose Latte</span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Mocha</span>
+                            <span class="bev-hot">RM 12.90</span>
+                            <span class="bev-cold">RM 13.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Gula Melaka Latte</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Creamy Americano</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Espresso Matcha</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 13.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name-wrap">
+                                <span class="item-name">Buttercream Latte</span>
+                                <span class="signature-badge">Signature</span>
+                            </span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name-wrap">
+                                <span class="item-name">Seasalt Latte</span>
+                                <span class="signature-badge">Signature</span>
+                            </span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <h4 class="h4-size">Non Coffee</h4>
+                <div class="beverage-header">
+                    <span class="bev-name-header"></span>
+                    <span class="bev-hot-header">Hot</span>
+                    <span class="bev-cold-header">Cold</span>
+                </div>
+                <ul>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Matcha Latte</span>
+                            <span class="bev-hot">RM 12.90</span>
+                            <span class="bev-cold">RM 13.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Vanilla Matcha</span>
+                            <span class="bev-hot">RM 12.90</span>
+                            <span class="bev-cold">RM 13.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Chocolate</span>
+                            <span class="bev-hot">RM 12.90</span>
+                            <span class="bev-cold">RM 13.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">French Chocolate</span>
+                            <span class="bev-hot">RM 12.90</span>
+                            <span class="bev-cold">RM 13.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Hazelnut Chocolate</span>
+                            <span class="bev-hot">RM 11.90</span>
+                            <span class="bev-cold">RM 12.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name-wrap">
+                                <span class="item-name">Strawberry Matcha</span>
+                                <span class="signature-badge">Popular</span>
+                            </span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 14.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Buttercream Matcha</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 14.90</span>
+                        </div>
+                    </li>
+                </ul>
+
+                <h4 class="h4-size">Frappe</h4>
+                <div class="beverage-header">
+                    <span class="bev-name-header"></span>
+                    <span class="bev-hot-header">Hot</span>
+                    <span class="bev-cold-header">Cold</span>
+                </div>
+                <ul>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Strawberry Frappe</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 15.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Choco-Chip Frappe</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 15.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Matcha Frappe</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 16.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Biscoff Frappe</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 16.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Java Chip Frappe</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 16.90</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="beverage-row">
+                            <span class="item-name">Caramel Frappe</span>
+                            <span class="bev-hot">-</span>
+                            <span class="bev-cold">RM 15.90</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="https://www.instagram.com/azcoffee.co/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.facebook.com/azcoffee.co/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.tiktok.com/@azcoffee.co" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="https://www.threads.net/@azcoffee.co" target="_blank" rel="noopener noreferrer">Threads</a>
+            </div>
+            <p>&copy; 2026 <span>AZ Coffee</span>. Setia Alam, Shah Alam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
